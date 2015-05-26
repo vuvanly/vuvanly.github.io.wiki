@@ -10,3 +10,52 @@ If you want to play the audio, just replace the `pause` with `play`. Here, audio
 
 ## The audio cannot play in Android 4.0 ~ 4.3
 When i load the html file has audio tag, the phone with Android version > 4.3 can work well but the phone with lower version cannot play audio. So the problem is the `Webview` has some change from Android 4.3 to 4.4. And one more problems here is that i put the html file inside `Internal Storage` so that it cannot be loaded. So i move the html file into `External Storage` and the problem is solved.
+
+#Cache the website
+Many apps have the homepage website for that app, so we often have one page for `WebActivity`. Normally, we need internet to load the webpage, but the problem here is that when network is available i want load webpage from network, and when network the isn't available i want to load it from local cache. 
+One more thing that i want preload the webpage from previous Activity as well.
+So below is what i do:
+```java
+   public static void loadWebCache(String url, final Context context, final FragmentManager fragmentManager) {
+        final Intent webIntent = new Intent(context, WebActivity.class);
+        final WebView webView = new WebView(context);
+        webView.getSettings().setAppCacheMaxSize(APP_CACHE_SIZE);
+        webView.getSettings().setAppCachePath(context.getApplicationContext().getCacheDir().getAbsolutePath());
+        webView.getSettings().setAllowFileAccess(true);
+        webView.getSettings().setAppCacheEnabled(true);
+        webView.getSettings().setJavaScriptEnabled(true);
+        webView.getSettings().setCacheMode(WebSettings.LOAD_DEFAULT);
+        if (!ICTEL.isNetworkAvailable(context)) { // loading offline
+            webView.getSettings().setCacheMode(WebSettings.LOAD_CACHE_ONLY);
+        } else {
+            ICTEL.showLoadingDialog(context);
+        }
+
+        webView.setWebViewClient(new WebViewClient() {
+            @Override
+            public void onReceivedError(WebView view, int errorCode,
+                                        String description, String failingUrl) {
+                webIntent.putExtra("can_load", false);
+            }
+
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                ICTEL.dismissLoadingDialog();
+                if (!webIntent.getBooleanExtra("can_load", true)) {
+                    errorDialog = new CustomAlertDialog();
+                    Bundle errorBundle = new Bundle();
+                    errorBundle.putString(ICTEL.TITLE, context.getResources().getString(R.string.text_error_title));
+                    errorBundle.putString(ICTEL.ERROR_MESSAGE, context.getResources()
+                            .getString(R.string.msg_network_error));
+                    errorDialog.setArguments(errorBundle);
+                    ICTEL.addFragmentOnlyOnce(fragmentManager, errorDialog, ICTEL.ERROR_MESSAGE);
+                } else {
+                    webIntent.putExtra("url", url);
+                    webIntent.putExtra("title", view.getTitle());
+                    context.startActivity(webIntent);
+                }
+            }
+        });
+        webView.loadUrl(url);
+    }
+```
