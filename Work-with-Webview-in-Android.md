@@ -180,3 +180,35 @@ I use Google View service to show these kind of link inside my Webview
         }
     }
 ```
+# Add CSS to html file
+My html file has 2 parts `answer` and `question`. I want to hide the `answer` part. So i do like this:
+```
+public String addCustomCss(String htmlURL) {
+        InputStream is;
+        try {
+            is = new FileInputStream(htmlURL);
+            int size = is.available();
+
+            byte[] buffer = new byte[size];
+            is.read(buffer);
+            is.close();
+
+            String str = new String(buffer);
+            // Here i add the css to hide the answer part
+            str = str.replace("id=\"answer_box\"", "id=\"answer_box\" style=\"display: none;\"");
+
+            return str;
+        } catch (FileNotFoundException e) {
+            e.printStackTrace();            
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+        return "";
+    }
+```
+And i load html file from it's converted data:
+```java
+Webview wvQuestion;
+String htmlData = addCustomCss(url);
+wvQuestion.loadDataWithBaseURL(baseFolder, htmlData, "text/html", "UTF-8", null);
+```
