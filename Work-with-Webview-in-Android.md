@@ -218,6 +218,7 @@ In some low devices, my `Webview` cannot load the local html file (contains audi
 So i cheated here that i load other url for the first time and my url in the next time.
 ```java
         private boolean loadFirstTime = false;
+        Webview wvQuestion;
 
         if (!loadFirstTime){
             wvQuestion.removeAllViews();
