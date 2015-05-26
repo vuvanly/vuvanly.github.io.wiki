@@ -212,3 +212,18 @@ Webview wvQuestion;
 String htmlData = addCustomCss(url);
 wvQuestion.loadDataWithBaseURL(baseFolder, htmlData, "text/html", "UTF-8", null);
 ```
+
+# Cannot load the local html file for the first time.
+In some low devices, my `Webview` cannot load the local html file (contains audio, image, css link) for the first time.
+So i cheated here that i load other url for the first time and my url in the next time.
+```java
+        private boolean loadFirstTime = false;
+
+        if (!loadFirstTime){
+            wvQuestion.removeAllViews();
+            wvQuestion.loadUrl("about:html");
+            loadFirstTime = true;
+        }
+        wvQuestion.removeAllViews();
+        wvQuestion.loadUrl(url);
+```
