@@ -16,6 +16,7 @@ Many apps have the homepage website for that app, so we often have one page for 
 One more thing that i want preload the webpage from previous Activity as well.
 So below is what i do:
 ```java
+   public static DialogFragment errorDialog;
    public static void loadWebCache(String url, final Context context, final FragmentManager fragmentManager) {
         final Intent webIntent = new Intent(context, WebActivity.class);
         final WebView webView = new WebView(context);
