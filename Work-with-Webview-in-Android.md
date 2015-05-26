@@ -60,3 +60,15 @@ So below is what i do:
         webView.loadUrl(url);
     }
 ```
+And we will call the above method when we click to item to change to `WebviewActivity`.
+`PreviousActivity`
+```java
+ICTEL.loadWebCache(ICTEL.HOME_PAGE, context, getChildFragmentManager());
+```
+In the method `onCreate` of WebviewActivity 
+```java
+        String url = getIntent().getStringExtra("url");
+        webView = (WebView) findViewById(R.id.wv_content);        
+        webView.getSettings().setCacheMode(WebSettings.LOAD_CACHE_ELSE_NETWORK);
+        webView.loadUrl(url);
+```
