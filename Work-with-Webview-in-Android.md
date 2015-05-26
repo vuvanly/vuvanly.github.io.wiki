@@ -65,10 +65,42 @@ And we will call the above method when we click to item to change to `WebviewAct
 ```java
 ICTEL.loadWebCache(ICTEL.HOME_PAGE, context, getChildFragmentManager());
 ```
-In the method `onCreate` of WebviewActivity 
+In the method `onCreate` of WebviewActivity to load Webview from Cache.
 ```java
         String url = getIntent().getStringExtra("url");
         webView = (WebView) findViewById(R.id.wv_content);        
         webView.getSettings().setCacheMode(WebSettings.LOAD_CACHE_ELSE_NETWORK);
         webView.loadUrl(url);
+```
+# Make the web content fit width.
+Layout `activity_web.xml`
+```java
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context="jp.co.asto.ictel.views.WebActivity">
+   
+    <WebView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:id="@+id/wv_content">
+    </WebView>
+</RelativeLayout>
+```
+And we config the `WebSetting` of Webview:
+```java
+        Webview webView = (WebView) findViewById(R.id.wv_content);
+
+        webView.setInitialScale(1);
+        webView.getSettings().setLayoutAlgorithm(WebSettings.LayoutAlgorithm.NORMAL);   // Fix the bug webview doesn't wrap text correctly
+        webView.getSettings().setJavaScriptEnabled(true);
+        webView.getSettings().setDomStorageEnabled(true);
+        webView.getSettings().setLoadWithOverviewMode(true);
+        webView.getSettings().setUseWideViewPort(true);
+        webView.getSettings().setSupportZoom(true);
+        webView.getSettings().setBuiltInZoomControls(true);
+        webView.getSettings().setDisplayZoomControls(false);
+        webView.setScrollBarStyle(WebView.SCROLLBARS_OUTSIDE_OVERLAY);
+        webView.setScrollbarFadingEnabled(false);
 ```
