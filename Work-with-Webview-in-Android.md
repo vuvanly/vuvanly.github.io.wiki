@@ -168,3 +168,15 @@ I use Google View service to show these kind of link inside my Webview
         }
     }
 ```
+
+## Want to go back to previous page when pressed back button
+```java
+    @Override
+    public void onBackPressed(){
+        if(webView.canGoBack()){
+            webView.goBack();
+        }else{
+            super.onBackPressed();
+        }
+    }
+```
