@@ -104,3 +104,67 @@ And we config the `WebSetting` of Webview:
         webView.setScrollBarStyle(WebView.SCROLLBARS_OUTSIDE_OVERLAY);
         webView.setScrollbarFadingEnabled(false);
 ```
+# Show Pdf, ppt, doc link inside the webview
+I use Google View service to show these kind of link inside my Webview
+```java
+     webView.setWebViewClient(new WebViewClient() {
+            @Override
+            public void onPageStarted(WebView view, String url, Bitmap favicon) {
+                if (isUrlCanViewByGoogle(url)) {
+                    ICTEL.showLoadingDialog(context);
+                }
+            }
+
+            @Override
+            public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                if (isUrlCanViewByGoogle(url)) {
+                    String googleDocsUrl = "http://docs.google.com/gview?embedded=true&url=";
+                    if (!url.contains(googleDocsUrl)){  // To fix the bug that cannot load the file in Android 5.1
+                        view.loadUrl(googleDocsUrl + url);
+                    }else{
+                        view.loadUrl(url);
+                    }
+                } else {
+                    view.loadUrl(url);
+                }
+                return true;
+            }
+
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                if (isUrlCanViewByGoogle(url)) {
+                    ICTEL.dismissLoadingDialog();
+                }
+            }
+        });
+
+        webView.loadUrl(url);
+     }
+
+     public boolean isUrlCanViewByGoogle(String url) {
+        if (url.endsWith(".pdf")
+                || url.endsWith(".txt")
+                || url.endsWith(".doc")
+                || url.endsWith(".docx")
+                || url.endsWith(".xls")
+                || url.endsWith(".xlsx")
+                || url.endsWith(".ppt")
+                || url.endsWith(".pptx")
+                || url.endsWith(".pages")
+                || url.endsWith(".ai")
+                || url.endsWith(".psd")
+                || url.endsWith(".tiff")
+                || url.endsWith(".dxf")
+                || url.endsWith(".svg")
+                || url.endsWith(".eps")
+                || url.endsWith(".ps")
+                || url.endsWith(".ttf")
+                || url.endsWith(".xps")
+                || url.endsWith(".zip")
+                || url.endsWith(".rar")) {
+            return true;
+        } else {
+            return false;
+        }
+    }
+```
