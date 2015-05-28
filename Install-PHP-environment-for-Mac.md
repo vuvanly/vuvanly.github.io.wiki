@@ -1,0 +1,17 @@
+In file `/etc/apache2/extra/httpd-vhosts.conf `
+
+```
+<VirtualHost *:80>
+    ServerAdmin vanly.se05@gmail.com
+    DocumentRoot "/Library/WebServer/Documents/rakujuku/for_broardcast_20150319/src/htdocs"
+    ServerName RakuJuku
+    ServerAlias rakujuku.com
+    ErrorLog "/private/var/log/apache2/dummy-host.example.com-error_log"
+    CustomLog "/private/var/log/apache2/dummy-host.example.com-access_log" common
+    <Directory "/Library/WebServer/Documents/rakujuku/for_broardcast_20150319/src/htdocs">
+        Allow from all
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+```
