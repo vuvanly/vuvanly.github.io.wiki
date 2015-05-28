@@ -1,3 +1,5 @@
+##Setup virtual host
+[http://coolestguidesontheplanet.com/set-virtual-hosts-apache-mac-osx-10-10-yosemite/](http://coolestguidesontheplanet.com/set-virtual-hosts-apache-mac-osx-10-10-yosemite/)
 ##Import database
 ```
 mysql -uroot
