@@ -1,3 +1,8 @@
+Inside source folder, run command:
+```
+sudo chmod -R 777 data/ hiddendata/ logs/ tmp/
+```
+
 In file `/etc/apache2/httpd.conf`, uncomment these below lines:
 ```
 LoadModule rewrite_module libexec/apache2/mod_rewrite.so
