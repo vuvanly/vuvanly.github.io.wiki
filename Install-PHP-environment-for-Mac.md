@@ -16,6 +16,7 @@ sudo chmod -R 777 data/ hiddendata/ logs/ tmp/
 In file `/etc/apache2/httpd.conf`, uncomment these below lines:
 ```
 LoadModule rewrite_module libexec/apache2/mod_rewrite.so
+LoadModule php5_module libexec/apache2/libphp5.so
 ```
 ##Fix error: Forbidden access: 
 In file `/etc/apache2/extra/httpd-vhosts.conf `
