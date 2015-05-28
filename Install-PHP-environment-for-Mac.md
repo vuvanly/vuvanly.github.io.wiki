@@ -35,3 +35,7 @@ In file `/etc/apache2/extra/httpd-vhosts.conf `
     </Directory>
 </VirtualHost>
 ```
+## Install PHP 5.3
+```
+brew install homebrew/php/php53
+```
