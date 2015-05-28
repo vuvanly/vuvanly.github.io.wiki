@@ -39,3 +39,9 @@ In file `/etc/apache2/extra/httpd-vhosts.conf `
 ```
 brew install homebrew/php/php53
 ```
+### Check version
+```
+httpd -v
+php -v 
+mysql -v
+```
