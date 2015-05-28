@@ -5,7 +5,8 @@ create database balinese;
 use balinese;
 source ~/Downloads/balinese.sql
 ```
-##Config access mode: Inside source folder, run command:
+##Config access mode: 
+Inside source folder, run command:
 ```
 sudo chmod -R 777 data/ hiddendata/ logs/ tmp/
 ```
@@ -14,7 +15,8 @@ In file `/etc/apache2/httpd.conf`, uncomment these below lines:
 ```
 LoadModule rewrite_module libexec/apache2/mod_rewrite.so
 ```
-##Fix error: Forbidden access: In file `/etc/apache2/extra/httpd-vhosts.conf `
+##Fix error: Forbidden access: 
+In file `/etc/apache2/extra/httpd-vhosts.conf `
 
 ```
 <VirtualHost *:80>
