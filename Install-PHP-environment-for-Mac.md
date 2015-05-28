@@ -45,3 +45,10 @@ httpd -v
 php -v 
 mysql -v
 ```
+
+### Apache command
+```
+sudo apachectl start
+sudo apachectl restart
+sudo apachectl stop
+```
