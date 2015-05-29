@@ -11,3 +11,9 @@ can use \G, \g
 ```
 SELECT * FROM sometable\G;
 ```
+## SVN
+### Revert
+```
+svn revert -R src/app/views/   //Revert folder
+svn revert src/app/views/index.php // revert file
+```
