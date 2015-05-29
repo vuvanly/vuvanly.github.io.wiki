@@ -53,3 +53,6 @@ sudo apachectl start
 sudo apachectl restart
 sudo apachectl stop
 ```
+
+### Fix error cannot connect to MySQL
+change host from `localhost` to `127.0.0.1`
