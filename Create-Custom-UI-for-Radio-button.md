@@ -1,5 +1,5 @@
 `Layout`
-```
+```xml
 <RadioGroup
         android:layout_width="fill_parent"
         android:layout_height="wrap_content"
@@ -43,7 +43,7 @@
     </RadioGroup>
 ```
 Below are styles for RadioButton (inside `values\styles.xml`)
-```
+```xml
     <style name="MyRadioButton"> // for center options
         <item name="android:button">@null</item>
         <item name="android:textColor">@drawable/radio_text_kanji_mode</item>
@@ -61,7 +61,7 @@ Below are styles for RadioButton (inside `values\styles.xml`)
     </style>
 ```
 Background for Left options (`drawable\radio_background_kanji_mode_left.xml`)
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item
@@ -84,7 +84,7 @@ Background for Left options (`drawable\radio_background_kanji_mode_left.xml`)
 </selector>
 ```
 Background for Right option (`drawable\radio_background_kanji_mode_right.xml`)
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item
@@ -99,7 +99,7 @@ Background for Right option (`drawable\radio_background_kanji_mode_right.xml`)
 </selector>
 ```
 Background for center option (`drawable\radio_background_kanji_mode.xml`)
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item
@@ -126,7 +126,7 @@ Background for center option (`drawable\radio_background_kanji_mode.xml`)
 </selector>
 ```
 Border for Radio Group (`drawable\radio_border.xml`)
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle" android:padding="10dp">
