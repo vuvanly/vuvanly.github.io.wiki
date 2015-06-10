@@ -136,3 +136,11 @@ Border for Radio Group (`drawable\radio_border.xml`)
     <corners android:radius="@dimen/border_radius"/>
 </shape>
 ```
+Radio button text (`drawable\radio_text_kanji_mode.xml`)
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:color="@android:color/white"/>
+    <item android:color="@android:color/black"/>
+</selector>
+```
