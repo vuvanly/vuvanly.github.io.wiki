@@ -145,4 +145,4 @@ Radio button text (`drawable\radio_text_kanji_mode.xml`)
 </selector>
 ```
 #Result
-[Screenshot](https://github.com/vuvanly/vuvanly/blob/master/IMG_0913.JPG)
+![Screenshot](https://github.com/vuvanly/vuvanly/blob/master/IMG_0913.JPG)
