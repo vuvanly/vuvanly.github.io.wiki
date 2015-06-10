@@ -144,3 +144,5 @@ Radio button text (`drawable\radio_text_kanji_mode.xml`)
     <item android:color="@android:color/black"/>
 </selector>
 ```
+#Result
+[Screenshot](https://github.com/vuvanly/vuvanly/blob/master/IMG_0913.JPG)
