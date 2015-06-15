@@ -36,6 +36,14 @@ In file `/etc/apache2/extra/httpd-vhosts.conf `
     </Directory>
 </VirtualHost>
 ```
+## Update ehost
+```
+cd /etc/hosts
+```
+add add 
+```
+127.0.0.1 domain.com
+```
 ## Install PHP 5.3
 ```
 brew install homebrew/php/php53
