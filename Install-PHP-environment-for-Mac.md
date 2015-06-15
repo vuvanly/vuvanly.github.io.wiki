@@ -38,7 +38,7 @@ In file `/etc/apache2/extra/httpd-vhosts.conf `
 ```
 ## Update ehost
 ```
-cd /etc/hosts
+sudo nano /etc/hosts
 ```
 add add 
 ```
