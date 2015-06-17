@@ -18,3 +18,8 @@ svn revert -R src/app/views/   //Revert folder
 svn revert src/app/views/index.php // revert file
 svn propset svn:ignore cache .    // cache is folder you want to ignore
 ```
+
+### Config file paths
+```
+/usr/local/opt/mysql/my.cnf // MYSQL config
+```
