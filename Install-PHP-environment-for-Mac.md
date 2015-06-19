@@ -70,3 +70,15 @@ mysql -uroot      # connect mysql
 
 ### Fix error cannot connect to MySQL
 change host from `localhost` to `127.0.0.1`
+
+### TIPS when import big database.
+#### Remove foreign key checking.
+Try DISABLE KEYS or
+```
+SET FOREIGN_KEY_CHECKS=0;
+```
+make sure to
+```
+SET FOREIGN_KEY_CHECKS=1;
+```
+after.
