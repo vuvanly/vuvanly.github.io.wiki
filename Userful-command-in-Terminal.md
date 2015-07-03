@@ -23,3 +23,6 @@ svn propset svn:ignore cache .    // cache is folder you want to ignore
 ```
 /usr/local/opt/mysql/my.cnf // MYSQL config
 ```
+
+### Import and Export in MySQL
+()[http://stackoverflow.com/questions/11407349/mysql-how-to-export-and-import-an-sql-file-from-command-line]
