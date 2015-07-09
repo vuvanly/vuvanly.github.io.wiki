@@ -9,7 +9,7 @@ The browser in computer will show all the opened page in your device. You can cl
 1. Connect your iOS device with Macbook by USB cable.
 2. In your iPhone. Go to `Settings` -> `Safari` -> `Advanced` -> Enable `Web Inspector` (This setting maybe different based on iOS version)
 3. In your Macbook, open Safari. 
-  *  If your Safari has `Develope` tab, skip this step. 
-Enable Develope Tab in your Safari. Go to `Safari` -> `Preferences` -> `Advanced` Tab -> Enable `Show Develope menu in menu bar`.
+  *  Enable Develope Tab in your Safari: If your Safari has `Develope` tab, skip this step. 
+Go to `Safari` -> `Preferences` -> `Advanced` Tab -> Enable `Show Develope menu in menu bar`.
   *  Go to `Develope` tab -> Select your device -> Select the website you want to inspect.
 
