@@ -3,6 +3,8 @@
 2. Open chrome browser, go with url `chrome://inspect/#devices`
 3. Accept request by computer in your device. After that your device with be showed in browser.
 The browser in computer will show all the opened page in your device. You can click to `inspect` link to open `Developer Tools` for your current website in your phone's browser.
+
+
 #iOS
 1. Connect your iOS device with Macbook by USB cable.
 2. In your iPhone. Go to `Settings` -> `Safari` -> `Advanced` -> Enable `Web Inspector` (This setting maybe different based on iOS version)
