@@ -25,7 +25,7 @@ Vì văn hoá Nhật ảnh hưởng khá nhiều từ phương Tây nên có l�
 
 App này thì mình mới xài gần đây, mình xài chủ yếu là dùng cho luyện nghe. Cách học của app này là mỗi ngày bạn học 20 từ, có ôn tập lại ở ngày tiếp theo. 
 
-Trên Web của app này hiện nay có khá nhiều bộ flashcard để học tập có phần âm thanh. Sau khi bạn cài app xong, bạn nhấn vào icon hình dấu cộng -> `Get Shared decks`. Lúc này bạn sẽ được dẫn tới trang web của Anki, bạn chọn ngôn ngữ là tiếng Nhật (Japanese). Sau đó trang web sẽ liệt kê ra hết tất cả các bộ sưu tập Flashcard. 
+Trên Web của app này hiện nay có khá nhiều bộ flashcard để học tập có phần âm thanh. Sau khi bạn cài app xong, bạn nhấn vào icon hình dấu cộng `(+)` -> `Get Shared decks`. Lúc này bạn sẽ được dẫn tới trang web của Anki, bạn chọn ngôn ngữ là tiếng Nhật (Japanese). Sau đó trang web sẽ liệt kê ra hết tất cả các bộ sưu tập Flashcard. 
 
 Bạn để ý là phần cột sẽ có 1 cột là `Audio` thì số ở cột này biểu thị số file audio mà bộ sưu tập đó đang có. Mình thì mình tải các bộ sưu tập có số file audio nhiều. Muốn tải bộ sưu tập nào, bạn click vào nút `Info`, kéo xuống dưới cùng có chữ `Download`. Nhấn vào và đợi file tải xong. Khi file tải xong thì bạn click vào file đó, dữ liệu của file sẽ được import vào app.
 
