@@ -1,5 +1,6 @@
 #Các app đang sử dụng trên Android 
-1. MAZII APP
+1. **MAZII APP**
+
 [Link trên Store](https://play.google.com/store/apps/details?id=com.mazii.dictionary)
 App này mình dùng chủ yếu để tra nghĩa tiếng Việt và tra từ Kanji cho nó. Lâu lâu cũng lấy ra đọc ngữ pháp chơi. App này mình chủ yếu để tra chữ Kanji và học Kanji vì nó có nghĩa, có cách viết, có từ ví dụ và có bộ thành phần nên mình có thể học theo kiểu ghi nhớ. 
 
@@ -9,7 +10,8 @@ Trước mình học tiếng Nhật theo kiểu từ tiếng Anh, nhưng từ ng
 
 Hiện tại version mới của app có update thêm phần `câu` nữa nên chắc sắp tới thử học thêm phần này thử.
 
-2. TANGORIN
+2. **TANGORIN**
+
 [Link trên Store](https://play.google.com/store/apps/details?id=com.tangorin.app).
 
 May mắn là phiên bản này trên Android là miễn phí nên bạn có thể sử dụng nó thoải mái.
