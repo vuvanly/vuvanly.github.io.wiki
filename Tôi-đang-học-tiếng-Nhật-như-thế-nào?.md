@@ -8,6 +8,7 @@ Ví dụ như chữ: 議　（chữ NGHI) gồm bộ thành phần là 言 (NGÔ
 Trước mình học tiếng Nhật theo kiểu từ tiếng Anh, nhưng từ ngày mình học sâu vào Kanji thì mình thấy một lợi thế rất lớn khi học tiếng Nhật của người Việt là mình có Hán Việt. Học tiếng Nhật theo kiểu Hán Việt thì khi mình biết nghĩa 1 từ, mình có thể đoán được nghĩa của những từ nó đi cùng. Ví dụ như chữ 戦争 là CHIẾN TRANH thì nghĩa của nó cũng là chiến tranh.
 
 Hiện tại version mới của app có update thêm phần `câu` nữa nên chắc sắp tới thử học thêm phần này thử.
+
 2. TANGORIN
 [Link trên Store](https://play.google.com/store/apps/details?id=com.tangorin.app).
 
