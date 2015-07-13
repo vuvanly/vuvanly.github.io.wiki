@@ -26,6 +26,8 @@ log-queries-not-using-indexes
 ```
 EXPLAIN SELECT * FROM table;
 ```
+### Links
+[Webinar_2013_Advanced_Query_Tuning.pdf](https://www.percona.com/sites/default/files/presentations/Webinar_2013_Advanced_Query_Tuning.pdf)
 ## SVN
 ### Revert
 ```
