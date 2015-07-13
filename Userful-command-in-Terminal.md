@@ -26,6 +26,12 @@ log-queries-not-using-indexes
 ```
 EXPLAIN SELECT * FROM table;
 ```
+### View precise time in SQL query
+```
+set profiling=1;
+select count(*) from tables;
+show profiles;
+```
 ### Links
 [Webinar_2013_Advanced_Query_Tuning.pdf](https://www.percona.com/sites/default/files/presentations/Webinar_2013_Advanced_Query_Tuning.pdf)
 ## SVN
