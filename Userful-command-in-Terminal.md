@@ -22,6 +22,10 @@ slow-query-log  = /var/log/mysql/mysql-slow.log
 long_query_time  = 1
 log-queries-not-using-indexes
 ```
+### Using EXPLAIN to view how MySQL handle the query
+```
+EXPLAIN SELECT * FROM table;
+```
 ## SVN
 ### Revert
 ```
