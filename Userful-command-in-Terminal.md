@@ -11,6 +11,17 @@ can use \G, \g
 ```
 SELECT * FROM sometable\G;
 ```
+### Log slow queries
+Open `my.cnf` file
+```
+sudo nano /usr/local/opt/mysql/my.cnf
+```
+Write these lines to file
+```
+slow-query-log  = /var/log/mysql/mysql-slow.log
+long_query_time  = 1
+log-queries-not-using-indexes
+```
 ## SVN
 ### Revert
 ```
