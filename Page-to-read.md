@@ -1,0 +1,1 @@
+[http://thomaslarock.com/2015/06/101-things-i-wish-you-knew-about-sql-server](http://thomaslarock.com/2015/06/101-things-i-wish-you-knew-about-sql-server)
