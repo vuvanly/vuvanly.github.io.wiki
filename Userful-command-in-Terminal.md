@@ -54,3 +54,5 @@ svn propset svn:ignore cache .    // cache is folder you want to ignore
 ```
 mdfind kind:folder "folder_name"
 ```
+
+[https://github.com/jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)
