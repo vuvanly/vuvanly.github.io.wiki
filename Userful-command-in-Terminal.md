@@ -32,6 +32,10 @@ set profiling=1;
 select count(*) from tables;
 show profiles;
 ```
+### SCHEMAS Command
+```
+select COLUMN_NAME from information_schema.COLUMNS where TABLE_NAME='m_shop'; #Show columns name
+```
 ### Links
 [Webinar_2013_Advanced_Query_Tuning.pdf](https://www.percona.com/sites/default/files/presentations/Webinar_2013_Advanced_Query_Tuning.pdf)
 ## SVN
