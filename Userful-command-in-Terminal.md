@@ -66,3 +66,7 @@ mdfind kind:folder "folder_name"
 ```
 sudo passwd postgres
 ```
+##Quit postgres interactive commandline
+```
+\q
+```
