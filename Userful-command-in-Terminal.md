@@ -60,3 +60,9 @@ mdfind kind:folder "folder_name"
 ```
 
 [https://github.com/jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)
+
+#Postgres Command
+##Change password of user postgres
+```
+sudo passwd postgres
+```
