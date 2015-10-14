@@ -4,3 +4,4 @@
 
 #Japanese
 * [Anime Lyrics](http://www.animelyrics.com)
+* メールビジネスマナー(http://email.chottu.net/)
