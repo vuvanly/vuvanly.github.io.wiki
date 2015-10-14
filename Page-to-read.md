@@ -5,3 +5,4 @@
 #Japanese
 * [Anime Lyrics](http://www.animelyrics.com)
 * [メールビジネスマナー](http://email.chottu.net/)
+* [電話ビジネスマナー](http://www.jp-guide.net/businessmanner/tel/ukekata.html)
