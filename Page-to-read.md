@@ -6,3 +6,4 @@
 * [Anime Lyrics](http://www.animelyrics.com)
 * [メールビジネスマナー](http://email.chottu.net/)
 * [電話ビジネスマナー](http://www.jp-guide.net/businessmanner/tel/ukekata.html)
+* [擬音語・擬態語](http://nihonjiten.com/nihongo/giongo/)
